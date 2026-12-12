@@ -1,10 +1,8 @@
 <div align="center">
 
-<img src="./assets/santuario-malevolo-v2.svg" alt="Santuário Malévolo de Brayan Reinke" width="100%" />
+<img src="./assets/expansao-estudante-desempregado.svg" alt="Expansão de Domínio: Estudante Desempregado" width="100%" />
 
-# Brayan Reinke
-
-### Em busca de um estágio em TI
+<img src="./assets/nome-sukuna.svg" alt="Brayan Reinke" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=900&color=FF1F3D&center=true&vCenter=true&width=650&lines=Desmantelar+bugs;Expandindo+meu+dom%C3%ADnio+em+TI;HTML+%7C+CSS+%7C+JavaScript" alt="Tecnologias de Brayan Reinke" />
 
@@ -20,7 +18,7 @@
 
 <div align="center">
 
-<img src="./assets/aura-registro.svg" alt="Aura em expansão" width="100%" />
+<img src="./assets/ficha-rpg.svg" alt="Ficha de RPG de Brayan Reinke" width="100%" />
 
 </div>
 
@@ -36,11 +34,11 @@ Meu site pessoal é o **[codebyreinke.netlify.app](https://codebyreinke.netlify.
 
 <div align="center">
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![UML](https://img.shields.io/badge/UML-DC2626?style=for-the-badge&logo=uml&logoColor=white)
-<img src="./assets/astah-community.svg" alt="Astah Community" height="42" />
+<img src="./assets/tech-html.svg" alt="HTML" height="42" />
+<img src="./assets/tech-css.svg" alt="CSS" height="42" />
+<img src="./assets/tech-javascript.svg" alt="JavaScript" height="42" />
+<img src="./assets/tech-uml.svg" alt="UML" height="42" />
+<img src="./assets/tech-astah.svg" alt="Astah Community" height="42" />
 
 </div>
 
@@ -53,9 +51,6 @@ Meu site pessoal é o **[codebyreinke.netlify.app](https://codebyreinke.netlify.
 <a href="https://github.com/brayanreinke-hash/Time-Travel">
   <img width="49%" src="./assets/project-time-travel.svg" alt="Projeto Time Travel" />
 </a>
-<a href="https://github.com/brayanreinke-hash/Gerador-de-Css">
-  <img width="49%" src="./assets/project-gerador-css.svg" alt="Projeto Gerador de CSS" />
-</a>
 
 <a href="https://github.com/brayanreinke-hash/Happy_JACKPOT">
   <img width="49%" src="./assets/project-happy-jackpot-hakari.svg" alt="Projeto Happy JACKPOT" />
@@ -66,7 +61,7 @@ Meu site pessoal é o **[codebyreinke.netlify.app](https://codebyreinke.netlify.
 
 </div>
 
-**Projetos linkados:** [Time Travel](https://github.com/brayanreinke-hash/Time-Travel) • [Gerador de CSS](https://github.com/brayanreinke-hash/Gerador-de-Css) • [Happy Jackpot](https://github.com/brayanreinke-hash/Happy_JACKPOT) • [Feliz Aniversário](https://github.com/brayanreinke-hash/feliz_aniversario)
+**Projetos em destaque:** [Time Travel](https://github.com/brayanreinke-hash/Time-Travel) • [Happy Jackpot](https://github.com/brayanreinke-hash/Happy_JACKPOT) • [Feliz Aniversário](https://github.com/brayanreinke-hash/feliz_aniversario)
 
 ---
 
@@ -97,7 +92,11 @@ Meu site pessoal é o **[codebyreinke.netlify.app](https://codebyreinke.netlify.
 
 <div align="center">
 
-<img src="./assets/snake-contribution.svg" alt="Snake Contribution animada" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/brayanreinke-hash/brayanreinke-hash/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/brayanreinke-hash/brayanreinke-hash/output/github-contribution-grid-snake.svg" />
+  <img alt="Snake Contribution de Brayan Reinke" src="https://raw.githubusercontent.com/brayanreinke-hash/brayanreinke-hash/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
 
 </div>
 
@@ -117,7 +116,7 @@ Meu site pessoal é o **[codebyreinke.netlify.app](https://codebyreinke.netlify.
 
 <div align="center">
 
-<img src="./assets/aura-final.svg" alt="Aura farmada" width="100%" />
+<img src="./assets/final-vazio-gojo.svg" alt="Final dentro do Vazio Infinito" width="100%" />
 
 **Brayan Reinke — em busca de um estágio em TI**
 
