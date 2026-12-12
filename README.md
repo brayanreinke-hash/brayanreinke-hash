@@ -34,11 +34,11 @@ Meu site pessoal é o **[codebyreinke.netlify.app](https://codebyreinke.netlify.
 
 <div align="center">
 
-<img src="./assets/tech-html-v2.svg" alt="HTML" height="42" />
-<img src="./assets/tech-css.svg" alt="CSS" height="42" />
-<img src="./assets/tech-javascript.svg" alt="JavaScript" height="42" />
-<img src="./assets/tech-uml.svg" alt="UML" height="42" />
-<img src="./assets/tech-astah.svg" alt="Astah Community" height="42" />
+<img src="./assets/tech-html-v3.svg" alt="HTML" height="42" />
+<img src="./assets/tech-css-v3.svg" alt="CSS" height="42" />
+<img src="./assets/tech-javascript-v3.svg" alt="JavaScript" height="42" />
+<img src="./assets/tech-uml-v3.svg" alt="UML" height="42" />
+<img src="./assets/tech-astah-v3.svg" alt="Astah Community" height="42" />
 
 </div>
 
@@ -116,7 +116,7 @@ Meu site pessoal é o **[codebyreinke.netlify.app](https://codebyreinke.netlify.
 
 <div align="center">
 
-<img src="./assets/final-jackpot-hakari.svg" alt="Final Jackpot do Hakari" width="100%" />
+<img src="./assets/final-jackpot-hakari-v2.svg" alt="Final Jackpot do Hakari" width="100%" />
 
 **Brayan Reinke — em busca de um estágio em TI**
 
