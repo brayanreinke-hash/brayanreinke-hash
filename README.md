@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/expansao-estudante-desempregado.svg" alt="Expansão de Domínio: Estudante Desempregado" width="100%" />
+<img src="./assets/expansao-estudante-desempregado-v2.svg" alt="Expansão de Domínio: Estudante Desempregado" width="100%" />
 
 <img src="./assets/nome-sukuna.svg" alt="Brayan Reinke" width="100%" />
 
@@ -34,7 +34,7 @@ Meu site pessoal é o **[codebyreinke.netlify.app](https://codebyreinke.netlify.
 
 <div align="center">
 
-<img src="./assets/tech-html.svg" alt="HTML" height="42" />
+<img src="./assets/tech-html-v2.svg" alt="HTML" height="42" />
 <img src="./assets/tech-css.svg" alt="CSS" height="42" />
 <img src="./assets/tech-javascript.svg" alt="JavaScript" height="42" />
 <img src="./assets/tech-uml.svg" alt="UML" height="42" />
@@ -116,7 +116,7 @@ Meu site pessoal é o **[codebyreinke.netlify.app](https://codebyreinke.netlify.
 
 <div align="center">
 
-<img src="./assets/final-vazio-gojo.svg" alt="Final dentro do Vazio Infinito" width="100%" />
+<img src="./assets/final-jackpot-hakari.svg" alt="Final Jackpot do Hakari" width="100%" />
 
 **Brayan Reinke — em busca de um estágio em TI**
 
