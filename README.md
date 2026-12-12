@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/santuario-malevolo.svg" alt="Santuário Malévolo de Brayan Reinke" width="100%" />
+<img src="./assets/santuario-malevolo-v2.svg" alt="Santuário Malévolo de Brayan Reinke" width="100%" />
 
 # Brayan Reinke
 
@@ -45,17 +45,17 @@ Meu site pessoal é o **[codebyreinke.netlify.app](https://codebyreinke.netlify.
 <div align="center">
 
 <a href="https://github.com/brayanreinke-hash/Time-Travel">
-  <img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=brayanreinke-hash&repo=Time-Travel&theme=dracula&hide_border=true&locale=pt-br" alt="Projeto Time Travel" />
+  <img width="49%" src="./assets/project-time-travel.svg" alt="Projeto Time Travel" />
 </a>
 <a href="https://github.com/brayanreinke-hash/Gerador-de-Css">
-  <img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=brayanreinke-hash&repo=Gerador-de-Css&theme=dracula&hide_border=true&locale=pt-br" alt="Projeto Gerador de CSS" />
+  <img width="49%" src="./assets/project-gerador-css.svg" alt="Projeto Gerador de CSS" />
 </a>
 
 <a href="https://github.com/brayanreinke-hash/Happy_JACKPOT">
-  <img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=brayanreinke-hash&repo=Happy_JACKPOT&theme=dracula&hide_border=true&locale=pt-br" alt="Projeto Happy JACKPOT" />
+  <img width="49%" src="./assets/project-happy-jackpot.svg" alt="Projeto Happy JACKPOT" />
 </a>
 <a href="https://github.com/brayanreinke-hash/feliz_aniversario">
-  <img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=brayanreinke-hash&repo=feliz_aniversario&theme=dracula&hide_border=true&locale=pt-br" alt="Projeto Feliz Aniversário" />
+  <img width="49%" src="./assets/project-feliz-aniversario.svg" alt="Projeto Feliz Aniversário" />
 </a>
 
 </div>
@@ -89,11 +89,7 @@ Meu site pessoal é o **[codebyreinke.netlify.app](https://codebyreinke.netlify.
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/brayanreinke-hash/brayanreinke-hash/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/brayanreinke-hash/brayanreinke-hash/output/github-contribution-grid-snake.svg" />
-  <img alt="Animação da cobrinha nas contribuições de Brayan Reinke" src="https://raw.githubusercontent.com/brayanreinke-hash/brayanreinke-hash/output/github-contribution-grid-snake.svg" />
-</picture>
+<img src="./assets/snake-contribution.svg" alt="Snake Contribution animada" width="100%" />
 
 </div>
 
