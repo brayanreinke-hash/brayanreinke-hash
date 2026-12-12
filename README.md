@@ -18,6 +18,12 @@
 
 ## ⛩️ Registro do Feiticeiro
 
+<div align="center">
+
+<img src="./assets/aura-registro.svg" alt="Aura em expansão" width="100%" />
+
+</div>
+
 Sou **Brayan Reinke** e estou em busca de um **estágio em TI**.
 
 Trabalho com **HTML, CSS e JavaScript** e também utilizo **UML** e **Astah Community** para modelagem e organização de sistemas.
@@ -34,7 +40,7 @@ Meu site pessoal é o **[codebyreinke.netlify.app](https://codebyreinke.netlify.
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![UML](https://img.shields.io/badge/UML-DC2626?style=for-the-badge&logo=uml&logoColor=white)
-![Astah Community](https://img.shields.io/badge/Astah_Community-111111?style=for-the-badge&logoColor=white)
+<img src="./assets/astah-community.svg" alt="Astah Community" height="42" />
 
 </div>
 
@@ -52,7 +58,7 @@ Meu site pessoal é o **[codebyreinke.netlify.app](https://codebyreinke.netlify.
 </a>
 
 <a href="https://github.com/brayanreinke-hash/Happy_JACKPOT">
-  <img width="49%" src="./assets/project-happy-jackpot.svg" alt="Projeto Happy JACKPOT" />
+  <img width="49%" src="./assets/project-happy-jackpot-hakari.svg" alt="Projeto Happy JACKPOT" />
 </a>
 <a href="https://github.com/brayanreinke-hash/feliz_aniversario">
   <img width="49%" src="./assets/project-feliz-aniversario.svg" alt="Projeto Feliz Aniversário" />
@@ -60,11 +66,13 @@ Meu site pessoal é o **[codebyreinke.netlify.app](https://codebyreinke.netlify.
 
 </div>
 
+**Projetos linkados:** [Time Travel](https://github.com/brayanreinke-hash/Time-Travel) • [Gerador de CSS](https://github.com/brayanreinke-hash/Gerador-de-Css) • [Happy Jackpot](https://github.com/brayanreinke-hash/Happy_JACKPOT) • [Feliz Aniversário](https://github.com/brayanreinke-hash/feliz_aniversario)
+
 ---
 
 <div align="center">
 
-<img src="./assets/vazio-infinito.svg" alt="Vazio Infinito" width="100%" />
+<img src="./assets/vazio-infinito-v2.svg" alt="Vazio Infinito" width="100%" />
 
 </div>
 
@@ -77,9 +85,9 @@ Meu site pessoal é o **[codebyreinke.netlify.app](https://codebyreinke.netlify.
 
 <img src="https://streak-stats.demolab.com?user=brayanreinke-hash&theme=dracula&hide_border=true&locale=pt_BR" alt="Sequência de contribuições de Brayan Reinke" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=brayanreinke-hash&theme=dracula&hide_border=true&area=true" alt="Gráfico de atividades de Brayan Reinke" />
+<img src="./assets/grafico-atividades.svg" alt="Gráfico de atividades de Brayan Reinke" width="100%" />
 
-<img src="https://github-profile-trophy.vercel.app/?username=brayanreinke-hash&theme=dracula&no-frame=true&no-bg=true&margin-w=8" alt="Troféus do GitHub de Brayan Reinke" />
+<img src="./assets/trofeus-dominio.svg" alt="Troféus do GitHub de Brayan Reinke" width="100%" />
 
 </div>
 
@@ -109,7 +117,7 @@ Meu site pessoal é o **[codebyreinke.netlify.app](https://codebyreinke.netlify.
 
 <div align="center">
 
-### Não subestime o Rei das Maldições… nem o estagiário. 😈
+<img src="./assets/aura-final.svg" alt="Aura farmada" width="100%" />
 
 **Brayan Reinke — em busca de um estágio em TI**
 
