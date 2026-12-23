@@ -22,7 +22,7 @@
 
 </div>
 
-Sou **Brayan Reinke** e estou em busca de um **estágio em TI**.
+Sou **Brayan Reinke**, concluí o **ensino médio em 18/12/2026** e estou em busca de um **estágio em TI**.
 
 Trabalho com **HTML, CSS e JavaScript** e também utilizo **UML** e **Astah Community** para modelagem e organização de sistemas.
 
